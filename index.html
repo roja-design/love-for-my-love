@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A little corner of the internet made with all my love."
+    />
+    <title>For My Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-one" aria-hidden="true"></div>
+    <div class="glow glow-two" aria-hidden="true"></div>
+    <div id="hearts" class="hearts" aria-hidden="true"></div>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">A small place for a big feeling</p>
+        <h1 id="hero-title">For My <em>Love</em></h1>
+        <p class="intro">
+          If I could give you one thing, it would be the ability to see yourself
+          through my eyes — where you are always beautiful, always enough, and
+          always deeply loved.
+        </p>
+
+        <button id="open-heart" class="heart-button" type="button">
+          <span class="button-heart" aria-hidden="true">♥</span>
+          Open My Heart
+        </button>
+      </section>
+
+      <section id="love-letter" class="letter card" aria-hidden="true">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <p class="letter-text">
+          You make ordinary moments feel magical. Your smile is my favorite
+          sight, your laughter is my favorite sound, and your happiness is my
+          favorite wish.
+        </p>
+        <p class="letter-text">
+          In every lifetime, in every version of this world, I would still
+          choose you. Thank you for being my home, my calm, and my greatest
+          adventure.
+        </p>
+        <p class="signature">Forever yours ♡</p>
+      </section>
+
+      <section class="promises" aria-label="My promises to you">
+        <article class="promise card">
+          <span class="promise-icon" aria-hidden="true">☀</span>
+          <h2>To cherish you</h2>
+          <p>In every season, on every ordinary and extraordinary day.</p>
+        </article>
+        <article class="promise card">
+          <span class="promise-icon" aria-hidden="true">∞</span>
+          <h2>To choose you</h2>
+          <p>Again and again, because loving you is my favorite choice.</p>
+        </article>
+        <article class="promise card">
+          <span class="promise-icon" aria-hidden="true">✦</span>
+          <h2>To make you smile</h2>
+          <p>With little joys, warm hugs, and a love that always grows.</p>
+        </article>
+      </section>
+
+      <section class="share card">
+        <p class="share-kicker">Made with love, just for you</p>
+        <h2>Keep this little love note close</h2>
+        <p>Send it to someone special — or keep it for a little reminder.</p>
+        <button id="share-button" class="share-button" type="button">
+          <span aria-hidden="true">↗</span>
+          Share This Love
+        </button>
+        <p id="share-status" class="share-status" role="status"></p>
+      </section>
+    </main>
+
+    <footer>Created with <span aria-label="love">♥</span> for you</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
